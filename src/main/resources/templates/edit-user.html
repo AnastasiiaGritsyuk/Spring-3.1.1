@@ -53,8 +53,8 @@
 </head>
 <body>
 <h1>Edit User</h1>
-<form th:action="@{/users/{id}(id=${user.id})}" th:object="${user}" th:method="PATCH">
-    <input type="hidden" th:field="*{id}">
+<form th:action="@{/users/{id}(id=${user.id})}" th:object="${user}" method="post">
+    <input type="hidden" th:field="*{id}"/>
 
     <label for="name">Name:</label>
     <input type="text" id="name" th:field="*{name}">
